@@ -1,0 +1,195 @@
+{
+ "settlement_date": "2026-12-07",
+ "holidays": [
+  "2026-12-25",
+  "2027-01-26",
+  "2027-03-29",
+  "2027-08-15"
+ ],
+ "curve": {
+  "valuation_date": "2026-12-07",
+  "tenors": [
+   0.25,
+   0.5,
+   1,
+   2,
+   3,
+   5,
+   7,
+   10,
+   15,
+   30
+  ],
+  "rates": [
+   0.0615,
+   0.062,
+   0.063,
+   0.064,
+   0.0648,
+   0.0655,
+   0.0662,
+   0.0668,
+   0.0675,
+   0.0682
+  ]
+ },
+ "bonds": [
+  {
+   "isin": "IN-GSEC-7.10-2034",
+   "coupon_rate": "0.0710",
+   "frequency": 2,
+   "day_count": "30/360 BOND",
+   "issue_date": "2024-04-08",
+   "maturity_date": "2034-04-08",
+   "bdc": "MODIFIED_FOLLOWING",
+   "eom": false,
+   "input": {
+    "yield": "0.0675"
+   }
+  },
+  {
+   "isin": "CORP-A365-8.25-2029",
+   "coupon_rate": "0.0825",
+   "frequency": 4,
+   "day_count": "ACT/365F",
+   "issue_date": "2024-06-30",
+   "maturity_date": "2029-06-30",
+   "bdc": "MODIFIED_FOLLOWING",
+   "eom": false,
+   "input": {
+    "clean_price": "101.25"
+   }
+  },
+  {
+   "isin": "CORP-EOM-5.00-2031",
+   "coupon_rate": "0.05",
+   "frequency": 2,
+   "day_count": "30E/360",
+   "issue_date": "2023-02-28",
+   "maturity_date": "2031-02-28",
+   "bdc": "MODIFIED_FOLLOWING",
+   "eom": true,
+   "input": {
+    "yield": "0.058"
+   }
+  },
+  {
+   "isin": "ZERO-2028",
+   "coupon_rate": "0",
+   "frequency": 2,
+   "day_count": "ACT/ACT ICMA",
+   "issue_date": "2025-12-15",
+   "maturity_date": "2028-12-15",
+   "bdc": "FOLLOWING",
+   "eom": false,
+   "input": {
+    "yield": "0.07"
+   }
+  },
+  {
+   "isin": "STUB-9.00-2036",
+   "coupon_rate": "0.09",
+   "frequency": 2,
+   "day_count": "ACT/ACT ICMA",
+   "issue_date": "2026-09-20",
+   "maturity_date": "2036-03-15",
+   "bdc": "MODIFIED_FOLLOWING",
+   "eom": false,
+   "input": {
+    "yield": "0.0925"
+   }
+  },
+  {
+   "isin": "LEAP-6.25-2030",
+   "coupon_rate": "0.0625",
+   "frequency": 4,
+   "day_count": "ACT/ACT ISDA",
+   "issue_date": "2020-02-29",
+   "maturity_date": "2030-02-28",
+   "bdc": "MODIFIED_FOLLOWING",
+   "eom": false,
+   "input": {
+    "yield": "0.061"
+   }
+  },
+  {
+   "isin": "MONTHLY-12-2028",
+   "coupon_rate": "0.12",
+   "frequency": 12,
+   "day_count": "ACT/360",
+   "issue_date": "2025-10-10",
+   "maturity_date": "2028-10-10",
+   "bdc": "FOLLOWING",
+   "eom": false,
+   "input": {
+    "clean_price": "98.50"
+   }
+  },
+  {
+   "isin": "LONG-4.50-2040",
+   "coupon_rate": "0.045",
+   "frequency": 2,
+   "day_count": "30/360 BOND",
+   "issue_date": "2010-05-15",
+   "maturity_date": "2040-05-15",
+   "bdc": "MODIFIED_FOLLOWING",
+   "eom": false,
+   "input": {
+    "yield": "0.052"
+   }
+  },
+  {
+   "isin": "NEGYLD-ZC-2027",
+   "coupon_rate": "0",
+   "frequency": 1,
+   "day_count": "ACT/ACT ISDA",
+   "issue_date": "2024-01-10",
+   "maturity_date": "2027-01-10",
+   "bdc": "FOLLOWING",
+   "eom": false,
+   "input": {
+    "yield": "-0.004"
+   }
+  },
+  {
+   "isin": "DISTRESSED-11-2027",
+   "coupon_rate": "0.11",
+   "frequency": 2,
+   "day_count": "30/360 BOND",
+   "issue_date": "2022-12-31",
+   "maturity_date": "2027-12-31",
+   "bdc": "MODIFIED_FOLLOWING",
+   "eom": true,
+   "input": {
+    "yield": "0.30"
+   }
+  }
+ ],
+ "demand": {
+  "isin": "IN-GSEC-7.10-2034",
+  "dealer_cost_clean": 99.2,
+  "prices": [
+   98.6,
+   99.0,
+   99.4,
+   99.8,
+   100.2,
+   100.6,
+   101.0,
+   101.4,
+   101.8
+  ],
+  "quantities": [
+   8414,
+   7554,
+   6200,
+   5294,
+   4383,
+   3933,
+   3662,
+   3024,
+   2701
+  ],
+  "note": "synthetic RFQ ladder (price per 100, size in units) for demonstration"
+ }
+}
