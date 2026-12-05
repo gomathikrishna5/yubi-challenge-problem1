@@ -1,8 +1,8 @@
 # Problem 1 – High-Precision Bond Pricing Engine
 **Candidate Name:** P Gomathi Krishna
 **Institution & Roll Identifier:** VIT-AP University | <23BCE7981>
-**GitHub Repository Link:** <REPO URL>
-**Target Commit Hash:** <SHA>
+**GitHub Repository Link:** <https://github.com/gomathikrishna5/yubi-challenge-problem1>
+**Target Commit Hash:** <provided in submission email>
 
 ## 1. Problem Definition
 Price fixed-rate bonds deterministically and at high throughput from term sheets (coupon, frequency, day-count, business-day rule, EOM, stubs) and market data, producing clean/dirty price, accrued, yield, risk, curve-based value, and a demand-aware quote.

@@ -8,6 +8,7 @@ kernel, a zero-curve / z-spread module and a price-elasticity-of-demand module.
 make run                       # tests + sample pricing + benchmark
 # or, fully containerised:
 docker build -t yubi-bond . && docker run --rm yubi-bond
+tests run separately with python -m unittest discover -s tests
 ```
 Outputs: console tables, `out/results.json` (deterministic), `out/benchmark.json`.
 Requires Python 3.12 and `numpy==2.5.4` (pinned in `requirements.txt`; Dockerfile pins the base image).
